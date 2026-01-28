@@ -27,7 +27,7 @@ My research revolves around **robotics** and **machine learning** with key inter
 We proposed a novel **Vision-Language-Action (VLA)** architecture that decouples reasoning (VLM) from motor control to synthesize realistic humanoid gaze. I engineered an automated pipeline using Google MediaPipe to create a custom dataset of 52 blendshape parameters and trained a conditional Action Transformer to predict 11-DoF joint trajectories. The system was validated in a high-fidelity MuJoCo simulation and achieved real-time interaction (>60Hz) with human-like attention switching.
 
 
-_Paper Coming Soon !!!_
+_Paper Coming Soon !!!_ (Co-first Author)
 <div style="clear:both;"></div>
 
 ## Reverse Joint Quadruped Robot       
