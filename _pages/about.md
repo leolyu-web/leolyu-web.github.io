@@ -30,6 +30,15 @@ We proposed a novel **Vision-Language-Action (VLA)** architecture that decouples
 _Paper Coming Soon !!!_ (Co-first Author)
 <div style="clear:both;"></div>
 
+## Generative Video Synthesis of Kinematic Mechanisms
+![Rehab Robot](/images/kinematic/kinematic_gif.gif){: .align-right width="350px"}
+
+Building on previous work that treated mechanism design as image generation, we reformulated kinematic synthesis as a Video Generation task to capture the full temporal dynamics of planar linkages. We developed a unified dataset of complex mechanisms and trained a Video Generation Model to synthesize novel topologies from motion and velocity profiles. This end-to-end framework bypasses manual analytical derivations, enabling rapid generative design of multi-joint systems from raw trajectories.
+
+
+_Paper Coming Soon !!!_ 
+<div style="clear:both;"></div>
+
 ## Reverse Joint Quadruped Robot       
 ![Rehab Robot](/images/robo_studio/robo_stu_2_gif.gif){: .align-right width="350px"}
 
