@@ -9,7 +9,7 @@ redirect_from:
 
 👋 **Hi there! I am Junlin (Leo) Lyu.**
 
-I am a Graduate Researcher and Master's student at Columbia University in the city of New York, where I work in the [Creative Machines Lab](https://www.creativemachineslab.com) under the supervision of [Prof. Hod Lipson](https://www.hodlipson.com).
+I am a Graduate Researcher and Master's student at Columbia University in the city of New York, where I work in the [Creative Machines Lab](https://www.creativemachineslab.com) under the supervision of [Prof. Hod Lipson](https://scholar.google.com/citations?user=F_Go4V4AAAAJ&hl=en&oi=ao).
 
 ## 🤖 Research Interests
 
